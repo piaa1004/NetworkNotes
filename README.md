@@ -1,8 +1,32 @@
 # NetworkNotes
 
-백엔드 개발을 하면서 자주 부딪히는 네트워크 기초를 정리한 노트입니다.
-
+백엔드 개발을 하면서 자주 부딪히는 **네트워크 기초**를 정리한 노트입니다.
 계층 구조와 주소 체계(IP, MAC)에서 시작해, 주소를 찾고 나눠 주는 프로토콜(ARP, DHCP, DNS), 진단(ICMP), 주소 변환(NAT)까지 다룹니다. 끝으로 개발할 때 늘 쓰는 `localhost`와 리눅스의 이름 해석 구조를 따로 깊게 팠습니다.
+
+![TCP/IP](https://img.shields.io/badge/TCP%2FIP-5A4FCF)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![systemd-resolved](https://img.shields.io/badge/systemd--resolved-2A2A2A)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+> 2025년 6월부터 2026년 7월까지 정리했습니다.
+
+<br>
+
+## 목차
+
+- [한눈에 보기](#한눈에-보기)
+- [먼저 읽어 볼 만한 글](#먼저-읽어-볼-만한-글)
+- [노트](#노트)
+
+<br>
+
+## 한눈에 보기
+
+<p align="center">
+  <img src="docs/images/overview.png" alt="TCP/IP 계층별 노트: 응용(DNS · DHCP · localhost) → 인터넷(IP · ICMP · NAT) → 링크(MAC · ARP), 그리고 리눅스의 이름 해석" width="100%">
+</p>
+
+<br>
 
 ## 먼저 읽어 볼 만한 글
 
@@ -14,7 +38,9 @@
 - Docker 내장 DNS(`127.0.0.11`)가 같은 패턴을 반복하는 방식
 - 이 구조가 `HOSTS.TXT` 시대에서 이어져 온 흐름
 
-## 목차
+<br>
+
+## 노트
 
 | 노트 | 내용 |
 |---|---|
